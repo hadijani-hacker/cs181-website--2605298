@@ -1,0 +1,75 @@
+
+[
+    {
+        "id": 1,
+        "name": "Colors of Imagination",
+        "artist": "Ayesha Khan",
+        "category": "Abstract",
+        "price": 4500,
+        "description": "An expressive composition of vibrant colors and creative shapes.",
+        "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 2,
+        "name": "Timeless Expressions",
+        "artist": "Hassan Ali",
+        "category": "Painting",
+        "price": 6500,
+        "description": "A traditional-inspired artwork celebrating artistic expression.",
+        "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 3,
+        "name": "Creative Horizons",
+        "artist": "Fatima Noor",
+        "category": "Abstract",
+        "price": 5200,
+        "description": "A modern composition inspired by imagination and color.",
+        "image": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 4,
+        "name": "Nature's Beauty",
+        "artist": "Ali Raza",
+        "category": "Painting",
+        "price": 3800,
+        "description": "A beautiful artistic interpretation of natural scenery.",
+        "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 5,
+        "name": "Artistic Vision",
+        "artist": "Sara Ahmed",
+        "category": "Illustration",
+        "price": 3000,
+        "description": "A creative visual composition with unique artistic details.",
+        "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 6,
+        "name": "Golden Memories",
+        "artist": "Usman Malik",
+        "category": "Photography",
+        "price": 2500,
+        "description": "A captivating visual study of light and atmosphere.",
+        "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 7,
+        "name": "Creative Dreams",
+        "artist": "Maham Iqbal",
+        "category": "Illustration",
+        "price": 4200,
+        "description": "A playful creative composition full of imagination.",
+        "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&auto=format&fit=crop"
+    },
+    {
+        "id": 8,
+        "name": "Peaceful Landscapes",
+        "artist": "Hamza Ahmed",
+        "category": "Painting",
+        "price": 5800,
+        "description": "A scenic artistic view inspired by natural landscapes.",
+        "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&auto=format&fit=crop"
+    }
+]

@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Art Bazzar about artwork, artist registration and marketplace inquiries.">
+    <title>Contact Us | Art Bazzar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body id="top">
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button"
+            aria-label="Open navigation" aria-expanded="false"
+            aria-controls="site-nav">☰</button>
+
+        <nav class="site-nav" id="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Explore Art</a>
+            <a href="faq.html">FAQs</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h1>We Would Love to Hear From You</h1>
+            <p>Questions about artwork? Want to join as an artist? Send us a message.</p>
+        </div>
+    </section>
+
+
+    <section class="section-padding">
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h2>Let's Start a Conversation</h2>
+
+                <p>
+                    Whether you are an artist, buyer or simply
+                    someone who loves creativity, we welcome
+                    your questions and ideas.
+                </p>
+
+                <div class="contact-info-card">
+                    <span class="value-icon">✉</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>artbazzar@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <span class="value-icon">✿</span>
+                    <div>
+                        <h3>For Artists</h3>
+                        <p>Ask us about joining our creative community.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <span class="value-icon">♡</span>
+                    <div>
+                        <h3>For Art Lovers</h3>
+                        <p>Ask us about artwork and purchasing arrangements.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="contact-form-wrapper">
+
+                <h2>Send Us a Message</h2>
+                <p>Fill in the details below and tell us how we can help.</p>
+
+                <form id="contact-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inquiry">Inquiry Type *</label>
+                        <select id="inquiry" name="inquiry" required>
+                            <option value="">Select an option</option>
+                            <option value="Buying Artwork">Buying Artwork</option>
+                            <option value="Artist Registration">Artist Registration</option>
+                            <option value="Selling Artwork">Selling Artwork</option>
+                            <option value="General Question">General Question</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject"
+                            placeholder="Enter message subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message →
+                    </button>
+
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="section-padding values-section">
+        <div class="container section-heading">
+            <span class="eyebrow">NEED QUICK HELP?</span>
+            <h2>Have a Look at Our FAQs</h2>
+            <p>Find answers to common questions about our marketplace.</p>
+            <a href="faq.html" class="btn btn-primary">Visit Help Center →</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+                <p>A home for every artist. Discover art. Support creativity.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Artwork Gallery</a>
+                <a href="faq.html">FAQs</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Connect</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span class="current-year"></span> Art Bazzar. All rights reserved.</p>
+            <a href="#top">Back to Top ↑</a>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

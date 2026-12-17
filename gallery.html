@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore paintings, illustrations and creative artwork at Art Bazzar.">
+    <title>Explore Artwork | Art Bazzar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body id="top">
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button"
+            aria-label="Open navigation" aria-expanded="false"
+            aria-controls="site-nav">☰</button>
+
+        <nav class="site-nav" id="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html" aria-current="page">Explore Art</a>
+            <a href="faq.html">FAQs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero gallery-hero">
+        <div class="container">
+            <span class="eyebrow">A WORLD OF ART</span>
+            <h1>Find Art That Speaks to You</h1>
+            <p>Explore creative works, discover new styles and celebrate talented artists.</p>
+        </div>
+    </section>
+
+
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR COLLECTION</span>
+                <h2>Explore the Gallery</h2>
+                <p>Search artwork or select a category to find something special.</p>
+            </div>
+
+            <div class="gallery-controls">
+
+                <label for="art-search" class="visually-hidden">Search artwork</label>
+                <input
+                    type="search"
+                    id="art-search"
+                    placeholder="Search artwork or artist...">
+
+                <label for="category-filter" class="visually-hidden">Filter by category</label>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Painting">Painting</option>
+                    <option value="Calligraphy">Calligraphy</option>
+                    <option value="Illustration">Illustration</option>
+                    <option value="Abstract">Abstract</option>
+                    <option value="Photography">Photography</option>
+                </select>
+
+            </div>
+
+            <p id="gallery-count" class="gallery-count" aria-live="polite">
+                Loading artwork...
+            </p>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Artwork cards are created using JavaScript and JSON. -->
+            </div>
+
+            <p id="gallery-error" class="form-status error" role="alert"></p>
+
+        </div>
+    </section>
+
+
+    <section class="cta-section">
+        <div class="container cta-content">
+            <span class="eyebrow">ARE YOU AN ARTIST?</span>
+            <h2>Your Artwork Deserves to Be Seen</h2>
+            <p>Join our creative community and introduce your work.</p>
+            <a href="contact.html" class="btn btn-light">Become an Artist →</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+                <p>A home for every artist. Discover art. Support creativity.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Artwork Gallery</a>
+                <a href="faq.html">FAQs</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Connect</h3>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span class="current-year"></span> Art Bazzar. All rights reserved.</p>
+            <a href="#top">Back to Top ↑</a>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
