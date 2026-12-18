@@ -75,6 +75,8 @@ img {
 
 .site-nav a {
     color: var(--green);
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .site-nav a:hover {
