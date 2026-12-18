@@ -168,6 +168,7 @@ img {
 
 .art-card, .gallery-card {
     transition: 0.3s;
+    box-shadow: 0 3px 10px #00000010;
 }
 
 .art-card:hover, .gallery-card:hover {
