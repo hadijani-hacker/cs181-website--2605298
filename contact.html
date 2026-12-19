@@ -9,16 +9,86 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
     <script src="js/app.js" defer></script>
+
+    <style>
+        .social-section {
+            background: #f0fbe9;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .social-section h2 {
+            color: #24452b;
+            margin: 12px 0;
+        }
+
+        .social-section > .container > p {
+            color: #687b68;
+            margin-bottom: 35px;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 18px;
+        }
+
+        .social-card {
+            background: white;
+            padding: 28px 15px;
+            border-radius: 13px;
+            text-decoration: none;
+            color: #24452b;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 22px rgba(0,0,0,0.1);
+            background: #e2f8d5;
+        }
+
+        .social-icon {
+            font-size: 34px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .social-card h3 {
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        .social-card p {
+            font-size: 13px;
+            color: #638065;
+        }
+
+        @media (max-width: 800px) {
+            .social-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .social-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
 </head>
 
 <body id="top">
 
 <header class="site-header">
     <div class="container nav-container">
+
         <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
 
         <button class="menu-toggle" id="menu-toggle" type="button"
@@ -32,6 +102,7 @@
             <a href="faq.html">FAQs</a>
             <a href="contact.html" aria-current="page">Contact</a>
         </nav>
+
     </div>
 </header>
 
@@ -45,11 +116,11 @@
         </div>
     </section>
 
-
     <section class="section-padding">
         <div class="container contact-grid">
 
             <div class="contact-info">
+
                 <span class="eyebrow">GET IN TOUCH</span>
                 <h2>Let's Start a Conversation</h2>
 
@@ -84,7 +155,6 @@
                 </div>
 
             </div>
-
 
             <div class="contact-form-wrapper">
 
@@ -142,13 +212,75 @@
         </div>
     </section>
 
+    <!-- SOCIAL MEDIA SECTION -->
+
+    <section class="social-section">
+        <div class="container">
+
+            <span class="eyebrow">FOLLOW OUR JOURNEY</span>
+
+            <h2>Connect With Art Bazzar</h2>
+
+            <p>
+                Follow us on social media to discover artwork,
+                meet artists and stay updated.
+            </p>
+
+            <div class="social-grid">
+
+                <a href="https://www.instagram.com/artbazzar.com/"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📸</span>
+                    <h3>Instagram</h3>
+                    <p>@artbazzar.com</p>
+                </a>
+
+                <a href="https://www.facebook.com/artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📘</span>
+                    <h3>Facebook</h3>
+                    <p>Art Bazzar</p>
+                </a>
+
+                <a href="https://www.tiktok.com/@artbazzar.com"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">🎵</span>
+                    <h3>TikTok</h3>
+                    <p>@artbazzar.com</p>
+                </a>
+
+                <a href="https://www.pinterest.com/artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📌</span>
+                    <h3>Pinterest</h3>
+                    <p>Art Bazzar</p>
+                </a>
+
+                <a href="https://www.youtube.com/@artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">▶️</span>
+                    <h3>YouTube</h3>
+                    <p>@artbazzar</p>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
 
     <section class="section-padding values-section">
         <div class="container section-heading">
+
             <span class="eyebrow">NEED QUICK HELP?</span>
+
             <h2>Have a Look at Our FAQs</h2>
+
             <p>Find answers to common questions about our marketplace.</p>
-            <a href="faq.html" class="btn btn-primary">Visit Help Center →</a>
+
+            <a href="faq.html" class="btn btn-primary">
+                Visit Help Center →
+            </a>
+
         </div>
     </section>
 
@@ -158,6 +290,7 @@
     <div class="container">
 
         <div class="footer-main">
+
             <div class="footer-brand">
                 <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
                 <p>A home for every artist. Discover art. Support creativity.</p>
@@ -174,10 +307,13 @@
 
             <div class="footer-links">
                 <h3>Connect</h3>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
-                <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                <a href="https://www.instagram.com/artbazzar.com/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/artbazzar" target="_blank">Facebook</a>
+                <a href="https://www.tiktok.com/@artbazzar.com" target="_blank">TikTok</a>
+                <a href="https://www.pinterest.com/artbazzar" target="_blank">Pinterest</a>
+                <a href="https://www.youtube.com/@artbazzar" target="_blank">YouTube</a>
             </div>
+
         </div>
 
         <div class="footer-bottom">
