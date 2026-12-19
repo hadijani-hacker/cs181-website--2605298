@@ -4,21 +4,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover beautiful paintings, calligraphy and creative artwork at Art Bazzar, a home for every artist.">
+
+    <meta name="description" content="Discover beautiful artwork, connect with talented artists and explore Art Bazzar.">
+
     <title>Art Bazzar | Discover Art. Support Artists.</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/app.js" defer></script>
+
+    <style>
+        /* FAQ SECTION */
+
+        .home-faq {
+            background: #f7fbf2;
+        }
+
+        .faq-group {
+            margin-bottom: 35px;
+        }
+
+        .faq-group-heading {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .faq-group-heading h3 {
+            color: #294c2e;
+            margin-bottom: 5px;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 18px 22px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid #e4eddf;
+        }
+
+        .faq-item summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: #294c2e;
+        }
+
+        .faq-item p {
+            margin-top: 15px;
+            color: #687b68;
+            line-height: 1.7;
+        }
+
+        /* CONTACT SECTION */
+
+        .home-contact {
+            background: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .contact-details {
+            display: grid;
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .contact-info-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            background: #f5faef;
+            border-radius: 10px;
+        }
+
+        .contact-info-card h3 {
+            color: #294c2e;
+            margin-bottom: 5px;
+        }
+
+        .contact-info-card p {
+            color: #687b68;
+        }
+
+        .contact-form-wrapper {
+            background: #f7fbf2;
+            padding: 30px;
+            border-radius: 14px;
+        }
+
+        .contact-form-wrapper h2 {
+            margin-bottom: 10px;
+        }
+
+        .form-group {
+            margin-top: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d7e5ce;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 14px;
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        /* SOCIAL MEDIA SECTION */
+
+        .social-section {
+            background: #f0fbe9;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .social-section h2 {
+            color: #24452b;
+            margin: 12px 0;
+        }
+
+        .social-section > .container > p {
+            color: #687b68;
+            margin-bottom: 35px;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 18px;
+        }
+
+        .social-card {
+            background: white;
+            padding: 28px 15px;
+            border-radius: 13px;
+            text-decoration: none;
+            color: #24452b;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-7px);
+            background: #e2f8d5;
+            box-shadow: 0 10px 22px rgba(0,0,0,0.1);
+        }
+
+        .social-icon {
+            font-size: 34px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .social-card h3 {
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        .social-card p {
+            font-size: 13px;
+            color: #638065;
+        }
+
+        @media (max-width: 800px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .social-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .social-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-form-wrapper {
+                padding: 20px;
+            }
+        }
+    </style>
 </head>
 
 <body id="top">
 
 <header class="site-header">
     <div class="container nav-container">
+
         <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
 
         <button class="menu-toggle" id="menu-toggle" type="button"
@@ -29,18 +227,22 @@
             <a href="index.html" aria-current="page">Home</a>
             <a href="about.html">About</a>
             <a href="gallery.html">Explore Art</a>
-            <a href="faq.html">FAQs</a>
-            <a href="contact.html">Contact</a>
+            <a href="#questions">FAQs</a>
+            <a href="#contact">Contact</a>
         </nav>
+
     </div>
 </header>
 
 <main>
 
+    <!-- HERO SECTION -->
+
     <section class="home-hero">
         <div class="container hero-grid">
 
             <div class="hero-content">
+
                 <span class="eyebrow">A WORLD OF CREATIVITY</span>
 
                 <h1>
@@ -60,12 +262,14 @@
                 </div>
 
                 <p class="hero-note">✦ A home for every artist.</p>
+
             </div>
 
             <div class="hero-image-wrap">
                 <img
                     src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1000&auto=format&fit=crop"
                     alt="Beautiful classical artwork displayed in an art gallery">
+
                 <div class="image-caption">
                     <span>ART IS EXPRESSION</span>
                     <strong>Every creation tells a story.</strong>
@@ -75,9 +279,13 @@
         </div>
     </section>
 
+    <!-- INTRO SECTION -->
+
     <section class="intro-section section-padding">
         <div class="container intro-content">
+
             <span class="eyebrow">MORE THAN A MARKETPLACE</span>
+
             <h2>Where Creativity Finds Its Home</h2>
 
             <p>
@@ -88,8 +296,11 @@
             </p>
 
             <a href="about.html" class="text-link">Discover our story →</a>
+
         </div>
     </section>
+
+    <!-- CATEGORIES SECTION -->
 
     <section class="section-padding category-section">
         <div class="container">
@@ -105,6 +316,7 @@
                 <a href="gallery.html?category=Painting" class="category-card">
                     <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700&auto=format&fit=crop"
                          alt="Colorful abstract painting">
+
                     <div class="category-info">
                         <h3>Paintings</h3>
                         <span>Explore collection →</span>
@@ -113,7 +325,8 @@
 
                 <a href="gallery.html?category=Calligraphy" class="category-card">
                     <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700&auto=format&fit=crop"
-                         alt="Artist working on creative artwork">
+                         alt="Creative artwork">
+
                     <div class="category-info">
                         <h3>Creative Art</h3>
                         <span>Explore collection →</span>
@@ -121,8 +334,9 @@
                 </a>
 
                 <a href="gallery.html?category=Illustration" class="category-card">
-                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700&auto=format&fit=crop"
-                         alt="Creative illustration and art materials">
+                    <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=700&auto=format&fit=crop"
+                         alt="Creative illustration">
+
                     <div class="category-info">
                         <h3>Illustrations</h3>
                         <span>Explore collection →</span>
@@ -132,6 +346,8 @@
             </div>
         </div>
     </section>
+
+    <!-- FEATURED ARTWORK -->
 
     <section class="section-padding featured-section">
         <div class="container">
@@ -147,6 +363,7 @@
                 <article class="art-card">
                     <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700&auto=format&fit=crop"
                          alt="Traditional framed painting">
+
                     <div class="art-card-content">
                         <span class="art-category">Painting</span>
                         <h3>Timeless Expressions</h3>
@@ -158,6 +375,7 @@
                 <article class="art-card">
                     <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700&auto=format&fit=crop"
                          alt="Colorful abstract artwork">
+
                     <div class="art-card-content">
                         <span class="art-category">Abstract</span>
                         <h3>Colors of Imagination</h3>
@@ -169,6 +387,7 @@
                 <article class="art-card">
                     <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=700&auto=format&fit=crop"
                          alt="Modern decorative artwork">
+
                     <div class="art-card-content">
                         <span class="art-category">Modern Art</span>
                         <h3>Creative Horizons</h3>
@@ -185,6 +404,8 @@
 
         </div>
     </section>
+
+    <!-- WHY ART BAZZAR -->
 
     <section class="section-padding values-section">
         <div class="container">
@@ -218,21 +439,342 @@
         </div>
     </section>
 
+    <!-- FAQ SECTION -->
+
+    <section class="section-padding home-faq" id="questions">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">ART BAZZAR HELP CENTER</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our marketplace.</p>
+            </div>
+
+            <div class="faq-group">
+
+                <div class="faq-group-heading">
+                    <span class="value-icon">♡</span>
+                    <div>
+                        <h3>For Art Lovers</h3>
+                        <p>Discovering and buying artwork.</p>
+                    </div>
+                </div>
+
+                <details class="faq-item">
+                    <summary>What is Art Bazzar?</summary>
+                    <p>
+                        Art Bazzar is an online art marketplace
+                        created to connect talented artists with
+                        people who appreciate beautiful artwork.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I explore artwork?</summary>
+                    <p>
+                        Visit our Explore Art page to browse
+                        different artwork categories and discover
+                        creative styles.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I purchase an artwork?</summary>
+                    <p>
+                        Select artwork from our gallery and contact
+                        our team to ask about availability, pricing
+                        and purchasing arrangements.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can I ask questions before buying?</summary>
+                    <p>
+                        Yes. You can contact our team with questions
+                        about an artwork before deciding to purchase it.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="faq-group">
+
+                <div class="faq-group-heading">
+                    <span class="value-icon">✿</span>
+                    <div>
+                        <h3>For Artists & Sellers</h3>
+                        <p>Showcase your talent and creativity.</p>
+                    </div>
+                </div>
+
+                <details class="faq-item">
+                    <summary>Who can join Art Bazzar?</summary>
+                    <p>
+                        Painters, illustrators, calligraphy artists,
+                        photographers and other creative individuals
+                        are welcome to introduce their work.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I become an artist?</summary>
+                    <p>
+                        Visit our Contact section and select Artist
+                        Registration. Introduce yourself and tell us
+                        about the artwork you create.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Do I need professional experience?</summary>
+                    <p>
+                        No. We welcome creative individuals at
+                        different experience levels.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="faq-group">
+
+                <div class="faq-group-heading">
+                    <span class="value-icon">✦</span>
+                    <div>
+                        <h3>General Information</h3>
+                        <p>More about our marketplace.</p>
+                    </div>
+                </div>
+
+                <details class="faq-item">
+                    <summary>Is Art Bazzar focused on Pakistan?</summary>
+                    <p>
+                        Yes. Art Bazzar aims to support Pakistan's
+                        artistic community and connect local artists
+                        with people who appreciate their work.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does the website process payments?</summary>
+                    <p>
+                        Online payment processing is not currently
+                        available directly through this website.
+                        Contact our team to discuss purchasing arrangements.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I report a problem?</summary>
+                    <p>
+                        Visit our Contact section and send us your
+                        question or concern.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="center-action">
+                <a href="faq.html" class="btn btn-primary">View All FAQs →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section class="section-padding home-contact" id="contact">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h2>We Would Love to Hear From You</h2>
+                <p>Questions about artwork? Want to join as an artist? Send us a message.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <h2>Let's Start a Conversation</h2>
+
+                    <p>
+                        Whether you are an artist, buyer or simply
+                        someone who loves creativity, we welcome
+                        your questions and ideas.
+                    </p>
+
+                    <div class="contact-details">
+
+                        <div class="contact-info-card">
+                            <span class="value-icon">✉</span>
+                            <div>
+                                <h3>Email</h3>
+                                <p>artbazzar@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <span class="value-icon">✿</span>
+                            <div>
+                                <h3>For Artists</h3>
+                                <p>Ask us about joining our creative community.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <span class="value-icon">♡</span>
+                            <div>
+                                <h3>For Art Lovers</h3>
+                                <p>Ask us about artwork and purchasing arrangements.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-form-wrapper">
+
+                    <h2>Send Us a Message</h2>
+                    <p>Fill in the details below and tell us how we can help.</p>
+
+                    <form id="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="example@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry">Inquiry Type *</label>
+                            <select id="inquiry" name="inquiry" required>
+                                <option value="">Select an option</option>
+                                <option value="Buying Artwork">Buying Artwork</option>
+                                <option value="Artist Registration">Artist Registration</option>
+                                <option value="Selling Artwork">Selling Artwork</option>
+                                <option value="General Question">General Question</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject"
+                                placeholder="Enter message subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message →
+                        </button>
+
+                        <p id="form-status" class="form-status"
+                            role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA SECTION -->
+
+    <section class="social-section">
+        <div class="container">
+
+            <span class="eyebrow">FOLLOW OUR JOURNEY</span>
+
+            <h2>Connect With Art Bazzar</h2>
+
+            <p>
+                Follow us on social media to discover artwork,
+                meet artists and stay updated.
+            </p>
+
+            <div class="social-grid">
+
+                <a href="https://www.instagram.com/artbazzar.com/"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📸</span>
+                    <h3>Instagram</h3>
+                    <p>@artbazzar.com</p>
+                </a>
+
+                <a href="https://www.facebook.com/artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📘</span>
+                    <h3>Facebook</h3>
+                    <p>Art Bazzar</p>
+                </a>
+
+                <a href="https://www.tiktok.com/@artbazzar.com"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">🎵</span>
+                    <h3>TikTok</h3>
+                    <p>@artbazzar.com</p>
+                </a>
+
+                <a href="https://www.pinterest.com/artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">📌</span>
+                    <h3>Pinterest</h3>
+                    <p>Art Bazzar</p>
+                </a>
+
+                <a href="https://www.youtube.com/@artbazzar"
+                    target="_blank" rel="noopener noreferrer" class="social-card">
+                    <span class="social-icon">▶️</span>
+                    <h3>YouTube</h3>
+                    <p>@artbazzar</p>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL ARTIST SECTION -->
+
     <section class="cta-section">
         <div class="container cta-content">
+
             <span class="eyebrow">YOUR CREATIVITY MATTERS</span>
+
             <h2>Are You an Artist?</h2>
-            <p>Showcase your creativity and become part of our artistic community.</p>
-            <a href="contact.html" class="btn btn-light">Join Our Community →</a>
+
+            <p>
+                Showcase your creativity and become part
+                of our artistic community.
+            </p>
+
+            <a href="#contact" class="btn btn-light">Join Our Community →</a>
+
         </div>
     </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer class="site-footer">
     <div class="container">
 
         <div class="footer-main">
+
             <div class="footer-brand">
                 <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
                 <p>A home for every artist. Discover art. Support creativity.</p>
@@ -244,26 +786,23 @@
                 <a href="about.html">About Us</a>
                 <a href="gallery.html">Artwork Gallery</a>
                 <a href="faq.html">FAQs</a>
-                <a href="contact.html">Contact</a>
+                <a href="#contact">Contact</a>
             </div>
 
             <div class="footer-links">
                 <h3>Connect</h3>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
-                <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                <a href="https://www.instagram.com/artbazzar.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/artbazzar" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.tiktok.com/@artbazzar.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.pinterest.com/artbazzar" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                <a href="https://www.youtube.com/@artbazzar" target="_blank" rel="noopener noreferrer">YouTube</a>
             </div>
+
         </div>
 
         <div class="footer-bottom">
             <p>&copy; <span class="current-year"></span> Art Bazzar. All rights reserved.</p>
-
-            <a href="#top"
-               style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 24px;background:#8fbc55;color:#ffffff;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;border-radius:30px;border:1px solid #8fbc55;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.10);"
-               onmouseover="this.style.background='#739b40';this.style.transform='translateY(-3px)'"
-               onmouseout="this.style.background='#8fbc55';this.style.transform='translateY(0)'">
-                ↑ Back to Top
-            </a>
+            <a href="#top">Back to Top ↑</a>
         </div>
 
     </div>
