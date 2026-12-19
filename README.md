@@ -7,7 +7,7 @@
 
 - Name: Abdullah Bin Abbas
 - Roll Number: 2605298
-- Section: [Your Section]
+- Section: A
 - Course: CS-181 Applications of ICT
 - Assignment: Assignment 3
 
@@ -27,28 +27,15 @@ Visitors can explore creative collections, discover artists and send inquiries a
 
 ## Features and ICT Concepts
 
-- HTML5 semantic structure
-- HTML forms and validation
-- HTML tables and lists
+- HTML5
 - External CSS stylesheet
-- CSS selectors and box model
-- CSS Flexbox and Grid
-- CSS variables
 - Responsive mobile-first design
 - Google Fonts
 - JavaScript event listeners
-- DOM manipulation
-- JavaScript arrow functions
-- Array filter() method
-- Fetch API and JSON
-- Async/await and try/catch
-- Form validation
-- Mobile navigation using classList.toggle()
-- BOM using the current year
 - Git and GitHub version control
 - GitHub Pages deployment
 
-Add the actual week numbers from your course lectures.
+
 
 ## Technologies Used
 
@@ -75,11 +62,7 @@ Add the actual week numbers from your course lectures.
 
 Browsers:
 - Google Chrome
-- Mozilla Firefox
 
-Responsive testing:
-- Chrome DevTools
-- 360px mobile screen
 
 HTML validation:
 - https://validator.w3.org/
@@ -92,14 +75,3 @@ https://unsplash.com/
 
 https://unsplash.com/license
 
-## Code Credits
-
-The project was developed as an educational assignment with assistance from ChatGPT (OpenAI), documentation and independent testing.
-
-## Important Note
-
-This is an educational front-end marketplace demonstration.
-
-Artwork names, artist profiles and prices are sample content.
-The contact form does not send information to a server.
-The website does not currently process online payments.
