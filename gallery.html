@@ -4,14 +4,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore paintings, illustrations and creative artwork at Art Bazzar.">
+    <meta name="description" content="Explore beautiful paintings, illustrations and creative artwork at Art Bazzar.">
+
     <title>Explore Artwork | Art Bazzar</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background: #fbfff7;
+        }
+
+        .gallery-hero {
+            background: linear-gradient(120deg, #d9f99d, #efffdc, #c4f18a);
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .gallery-hero h1 {
+            color: #183b20;
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .gallery-hero p {
+            color: #47634b;
+            font-size: 17px;
+        }
+
+        .gallery-controls {
+            display: flex;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .gallery-controls input,
+        .gallery-controls select {
+            padding: 14px;
+            border: 1px solid #d4e4c9;
+            border-radius: 8px;
+            background: white;
+            font-size: 15px;
+        }
+
+        .gallery-controls input {
+            flex: 1;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .art-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(35, 70, 30, 0.08);
+            transition: 0.3s;
+        }
+
+        .art-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 28px rgba(35, 70, 30, 0.15);
+        }
+
+        .art-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .art-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .art-info {
+            padding: 20px;
+        }
+
+        .art-info h3 {
+            font-size: 20px;
+            color: #24452b;
+            margin-bottom: 7px;
+        }
+
+        .art-info p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .art-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .art-price {
+            font-weight: 700;
+            font-size: 18px;
+            color: #39833e;
+        }
+
+        .wishlist-btn {
+            background: #e8f7dd;
+            color: #28652e;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .wishlist-btn:hover {
+            background: #c8edb4;
+        }
+
+        .cta-section {
+            background: #2e7139;
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .cta-section h2 {
+            font-size: 34px;
+            margin: 15px 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+
+        @media (max-width: 850px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-controls {
+                flex-direction: column;
+            }
+
+            .gallery-hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+
     <script src="js/app.js" defer></script>
 </head>
 
@@ -19,6 +176,7 @@
 
 <header class="site-header">
     <div class="container nav-container">
+
         <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
 
         <button class="menu-toggle" id="menu-toggle" type="button"
@@ -32,19 +190,26 @@
             <a href="faq.html">FAQs</a>
             <a href="contact.html">Contact</a>
         </nav>
+
     </div>
 </header>
 
 <main>
 
-    <section class="page-hero gallery-hero">
+    <section class="gallery-hero">
         <div class="container">
-            <span class="eyebrow">A WORLD OF ART</span>
+
+            <span class="eyebrow">A WORLD OF CREATIVITY</span>
+
             <h1>Find Art That Speaks to You</h1>
-            <p>Explore creative works, discover new styles and celebrate talented artists.</p>
+
+            <p>
+                Discover beautiful artwork, explore creative styles
+                and support talented artists.
+            </p>
+
         </div>
     </section>
-
 
     <section class="section-padding">
         <div class="container">
@@ -52,18 +217,16 @@
             <div class="section-heading">
                 <span class="eyebrow">OUR COLLECTION</span>
                 <h2>Explore the Gallery</h2>
-                <p>Search artwork or select a category to find something special.</p>
+                <p>Discover unique artwork created by talented artists.</p>
             </div>
 
             <div class="gallery-controls">
 
-                <label for="art-search" class="visually-hidden">Search artwork</label>
                 <input
                     type="search"
                     id="art-search"
                     placeholder="Search artwork or artist...">
 
-                <label for="category-filter" class="visually-hidden">Filter by category</label>
                 <select id="category-filter">
                     <option value="all">All Categories</option>
                     <option value="Painting">Painting</option>
@@ -75,26 +238,140 @@
 
             </div>
 
-            <p id="gallery-count" class="gallery-count" aria-live="polite">
-                Loading artwork...
+            <p id="gallery-count" class="gallery-count">
+                Showing 9 artworks
             </p>
 
             <div class="gallery-grid" id="gallery-grid">
-                <!-- Artwork cards are created using JavaScript and JSON. -->
+
+                <div class="art-card" data-category="Painting">
+                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700" alt="Colorful traditional painting">
+                    <div class="art-info">
+                        <h3>Colorful Dreams</h3>
+                        <p>By Sarah Ahmed · Painting</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 8,500</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Abstract">
+                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700" alt="Modern abstract artwork">
+                    <div class="art-info">
+                        <h3>Abstract Emotions</h3>
+                        <p>By Ali Hassan · Abstract</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 12,000</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Painting">
+                    <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=700" alt="Beautiful canvas painting">
+                    <div class="art-info">
+                        <h3>Nature's Beauty</h3>
+                        <p>By Ayesha Malik · Painting</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 6,500</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Calligraphy">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Creative calligraphy and art">
+                    <div class="art-info">
+                        <h3>Artistic Expressions</h3>
+                        <p>By Hassan Raza · Calligraphy</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 9,000</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Illustration">
+                    <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=700" alt="Creative illustration artwork">
+                    <div class="art-info">
+                        <h3>Creative World</h3>
+                        <p>By Fatima Noor · Illustration</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 5,500</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Abstract">
+                    <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=700" alt="Colorful abstract painting">
+                    <div class="art-info">
+                        <h3>Modern Colours</h3>
+                        <p>By Usman Khan · Abstract</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 15,000</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Photography">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700" alt="Beautiful mountain landscape photograph">
+                    <div class="art-info">
+                        <h3>Peaceful Mountains</h3>
+                        <p>By Hamza Ali · Photography</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 4,500</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Painting">
+                    <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=700" alt="Original colorful painting">
+                    <div class="art-info">
+                        <h3>Dreamy Colours</h3>
+                        <p>By Zainab Noor · Painting</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 7,500</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card" data-category="Illustration">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Artist working on a creative illustration">
+                    <div class="art-info">
+                        <h3>Creative Imagination</h3>
+                        <p>By Maryam Khan · Illustration</p>
+                        <div class="art-bottom">
+                            <span class="art-price">Rs. 6,000</span>
+                            <button class="wishlist-btn">♡ Wishlist</button>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
-            <p id="gallery-error" class="form-status error" role="alert"></p>
+            <p id="gallery-error" class="form-status error"></p>
 
         </div>
     </section>
 
-
     <section class="cta-section">
         <div class="container cta-content">
+
             <span class="eyebrow">ARE YOU AN ARTIST?</span>
+
             <h2>Your Artwork Deserves to Be Seen</h2>
+
             <p>Join our creative community and introduce your work.</p>
-            <a href="contact.html" class="btn btn-light">Become an Artist →</a>
+
+            <a href="contact.html" class="btn btn-light">
+                Become an Artist →
+            </a>
+
         </div>
     </section>
 
@@ -104,6 +381,7 @@
     <div class="container">
 
         <div class="footer-main">
+
             <div class="footer-brand">
                 <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
                 <p>A home for every artist. Discover art. Support creativity.</p>
@@ -124,6 +402,7 @@
                 <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
                 <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
             </div>
+
         </div>
 
         <div class="footer-bottom">
@@ -133,6 +412,53 @@
 
     </div>
 </footer>
+
+<script>
+    const search = document.getElementById("art-search");
+    const category = document.getElementById("category-filter");
+    const cards = document.querySelectorAll(".art-card");
+    const count = document.getElementById("gallery-count");
+
+    function filterArtwork() {
+        let searchText = search.value.toLowerCase();
+        let selectedCategory = category.value;
+        let visible = 0;
+
+        cards.forEach(function(card) {
+            let text = card.innerText.toLowerCase();
+            let cardCategory = card.dataset.category;
+
+            if (text.includes(searchText) &&
+                (selectedCategory === "all" || selectedCategory === cardCategory)) {
+
+                card.style.display = "block";
+                visible++;
+
+            } else {
+                card.style.display = "none";
+            }
+        });
+
+        count.innerText = "Showing " + visible + " artworks";
+    }
+
+    search.addEventListener("input", filterArtwork);
+    category.addEventListener("change", filterArtwork);
+
+    document.querySelectorAll(".wishlist-btn").forEach(function(button) {
+        button.addEventListener("click", function() {
+
+            if (button.innerText.includes("♡")) {
+                button.innerText = "♥ Saved";
+                button.style.background = "#c8edb4";
+            } else {
+                button.innerText = "♡ Wishlist";
+                button.style.background = "#e8f7dd";
+            }
+
+        });
+    });
+</script>
 
 </body>
 </html>
