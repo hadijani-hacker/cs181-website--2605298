@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the creative artists of Art Bazzar and discover the people behind the artwork.">
+    <title>Our Artists | Art Bazzar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .artists-hero {
+            padding: 85px 20px 75px;
+            text-align: center;
+            background: linear-gradient(135deg, #effbe8, #f8fcf4);
+        }
+        .artists-hero .container { max-width: 850px; }
+        .artists-hero h1 {
+            color: #24452b;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px, 6vw, 62px);
+            line-height: 1.12;
+            margin: 14px 0;
+        }
+        .artists-hero h1 span { color: #69a83f; }
+        .artists-hero p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #687b68;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .artists-intro { text-align: center; padding: 65px 20px 25px; }
+        .artists-intro h2 {
+            color: #24452b;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(27px, 4vw, 38px);
+            margin: 10px 0;
+        }
+        .artists-intro p { color: #687b68; max-width: 650px; margin: 0 auto; line-height: 1.7; }
+        .artist-directory { padding: 35px 20px 85px; background: #fbfdf9; }
+        .artist-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 26px;
+        }
+        .artist-profile-card {
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid #e4eddf;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(38, 75, 42, .055);
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+        .artist-profile-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 13px 28px rgba(38, 75, 42, .11);
+        }
+        .artist-cover {
+            height: 115px;
+            background: linear-gradient(120deg, #cdebb9, #eaf6df);
+        }
+        .artist-card-body { padding: 0 22px 24px; }
+        .artist-avatar {
+            width: 104px;
+            height: 104px;
+            margin-top: -52px;
+            border: 5px solid white;
+            border-radius: 50%;
+            object-fit: cover;
+            background: #eaf6df;
+        }
+        .artist-card-body h3 {
+            color: #24452b;
+            font-size: 21px;
+            margin: 13px 0 4px;
+        }
+        .artist-specialty {
+            display: inline-block;
+            color: #4e8734;
+            background: #eff9e9;
+            border-radius: 30px;
+            padding: 6px 11px;
+            font-size: 12px;
+            font-weight: 700;
+            margin: 5px 0 12px;
+        }
+        .artist-card-body p {
+            color: #687b68;
+            font-size: 14px;
+            line-height: 1.7;
+            min-height: 72px;
+        }
+        .artist-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 15px 0;
+            margin-top: 10px;
+            border-top: 1px solid #edf2e9;
+            color: #71816f;
+            font-size: 12px;
+        }
+        .artist-work {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            background: #f6faf2;
+            border-radius: 10px;
+            margin-bottom: 17px;
+        }
+        .artist-work img {
+            width: 58px;
+            height: 58px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .artist-work strong { display: block; color: #294c2e; font-size: 13px; }
+        .artist-work span { display: block; color: #71816f; font-size: 12px; margin-top: 4px; }
+        .artist-profile-card .btn { display: inline-block; text-decoration: none; }
+        .artist-note {
+            max-width: 800px;
+            margin: 38px auto 0;
+            padding: 22px 25px;
+            background: #f0f9e9;
+            border-left: 4px solid #78b94c;
+            border-radius: 9px;
+            color: #536b50;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+        .artists-cta {
+            padding: 65px 20px;
+            text-align: center;
+            background: #eaf7e1;
+        }
+        .artists-cta h2 {
+            color: #24452b;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(28px, 4vw, 39px);
+            margin: 10px 0;
+        }
+        .artists-cta p { color: #687b68; margin: 0 auto 22px; max-width: 600px; line-height: 1.7; }
+        @media (max-width: 900px) {
+            .artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 580px) {
+            .artist-grid { grid-template-columns: 1fr; }
+            .artists-hero { padding: 65px 18px 55px; }
+            .artist-card-body p { min-height: 0; }
+        }
+    </style>
+</head>
+
+<body id="top">
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+        <nav class="site-nav" id="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Explore Art</a>
+            <a href="artists.html" aria-current="page">Artists</a>
+            <a href="index.html#questions">FAQs</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="artists-hero">
+        <div class="container">
+            <span class="eyebrow">THE PEOPLE BEHIND THE ART</span>
+            <h1>Meet the <span>Artists</span></h1>
+            <p>Every artwork begins with an imagination. Get to know the creative people in our community and discover the stories, styles and ideas behind their work.</p>
+        </div>
+    </section>
+
+    <section class="artists-intro">
+        <div class="container">
+            <span class="eyebrow">CREATIVE MINDS, UNIQUE STORIES</span>
+            <h2>Discover Our Artist Community</h2>
+            <p>From expressive paintings to detailed calligraphy, explore a selection of artists and the work they love creating.</p>
+        </div>
+    </section>
+
+    <section class="artist-directory">
+        <div class="container">
+            <div class="artist-grid">
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop" alt="Portrait representing Sarah Ahmed">
+                        <h3>Sarah Ahmed</h3>
+                        <span class="artist-specialty">Painting & Fine Art</span>
+                        <p>Sarah creates expressive, colorful paintings inspired by everyday life, emotion and the beauty of ordinary moments.</p>
+                        <div class="artist-meta"><span>Based in Lahore</span><span>12 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=200&auto=format&fit=crop" alt="Colorful abstract painting">
+                            <div><strong>Colorful Dreams</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop" alt="Portrait representing Ali Hassan">
+                        <h3>Ali Hassan</h3>
+                        <span class="artist-specialty">Abstract Art</span>
+                        <p>Ali experiments with shapes, textures and bold colors to turn feelings and ideas into modern abstract compositions.</p>
+                        <div class="artist-meta"><span>Based in Islamabad</span><span>9 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=200&auto=format&fit=crop" alt="Abstract framed artwork">
+                            <div><strong>Abstract Emotions</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&auto=format&fit=crop" alt="Portrait representing Ayesha Malik">
+                        <h3>Ayesha Malik</h3>
+                        <span class="artist-specialty">Nature & Landscape</span>
+                        <p>Ayesha finds inspiration in gardens, flowers and peaceful landscapes, bringing natural colors into her paintings.</p>
+                        <div class="artist-meta"><span>Based in Karachi</span><span>15 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=200&auto=format&fit=crop" alt="Peaceful natural landscape">
+                            <div><strong>Nature's Beauty</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&auto=format&fit=crop" alt="Portrait representing Hassan Raza">
+                        <h3>Hassan Raza</h3>
+                        <span class="artist-specialty">Urdu Calligraphy</span>
+                        <p>Hassan combines traditional calligraphic forms with thoughtful composition to celebrate the beauty of written words.</p>
+                        <div class="artist-meta"><span>Based in Rawalpindi</span><span>8 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=200&auto=format&fit=crop" alt="Creative calligraphy-inspired artwork">
+                            <div><strong>Words of Beauty</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=300&auto=format&fit=crop" alt="Portrait representing Fatima Noor">
+                        <h3>Fatima Noor</h3>
+                        <span class="artist-specialty">Digital Illustration</span>
+                        <p>Fatima creates playful illustrations and imaginative characters, using digital tools to tell small visual stories.</p>
+                        <div class="artist-meta"><span>Based in Faisalabad</span><span>11 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=200&auto=format&fit=crop" alt="Colorful illustration">
+                            <div><strong>Creative World</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+                <article class="artist-profile-card">
+                    <div class="artist-cover"></div>
+                    <div class="artist-card-body">
+                        <img class="artist-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop" alt="Portrait representing Usman Khan">
+                        <h3>Usman Khan</h3>
+                        <span class="artist-specialty">Modern & Abstract Art</span>
+                        <p>Usman explores modern visual styles through energetic color combinations, layered textures and simple geometric forms.</p>
+                        <div class="artist-meta"><span>Based in Peshawar</span><span>10 artworks</span></div>
+                        <div class="artist-work">
+                            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=200&auto=format&fit=crop" alt="Modern decorative artwork">
+                            <div><strong>Modern Colours</strong><span>Featured artwork</span></div>
+                        </div>
+                        <a href="gallery.html" class="btn btn-primary">Explore Artwork →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="artist-note">
+                <strong>Demo content:</strong> These artist names, biographies, locations and profile details are fictional examples created to demonstrate how artist profiles can appear on Art Bazzar. The portraits and artwork are sample images from Unsplash, not verified photos or listings from real Art Bazzar members.
+            </div>
+        </div>
+    </section>
+
+    <section class="artists-cta">
+        <div class="container">
+            <span class="eyebrow">YOUR CREATIVITY MATTERS</span>
+            <h2>Are You an Artist?</h2>
+            <p>Have something creative to share? Get in touch with Art Bazzar and introduce us to your work.</p>
+            <a href="index.html#contact" class="btn btn-primary">Join Our Community →</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Art<span>Bazzar.</span></a>
+                <p>A home for every artist. Discover art. Support creativity.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Artwork Gallery</a>
+                <a href="artists.html">Meet Our Artists</a>
+                <a href="index.html#questions">FAQs</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h3>Connect</h3>
+                <a href="https://www.instagram.com/artbazzar.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/artbazzar" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.tiktok.com/@artbazzar.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.pinterest.com/artbazzar" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                <a href="https://www.youtube.com/@artbazzar" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span class="current-year"></span> Art Bazzar. All rights reserved.</p>
+            <a href="#top">Back to Top ↑</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
