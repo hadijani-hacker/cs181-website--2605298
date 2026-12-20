@@ -49,14 +49,56 @@ Visitors can explore creative collections, discover artists and send inquiries a
 
 ## Screenshots
 
-### Desktop Homepage
-![Desktop Homepage](images/desktop-home.png)
+Screenshot 1
+WhatsApp Image 2026-12-20 at 1.57.45 AM.jpeg
 
-### Mobile Homepage
-![Mobile Homepage](images/mobile-home.png)
+Screenshot 2
+WhatsApp Image 2026-12-20 at 1.57.57 AM.jpeg
 
-### W3C Validation
-![W3C Validation](images/w3c-validation.png)
+Screenshot 3
+WhatsApp Image 2026-12-20 at 1.58.11 AM.jpeg
+
+Screenshot 4
+WhatsApp Image 2026-12-20 at 1.58.24 AM.jpeg
+
+Screenshot 5
+WhatsApp Image 2026-12-20 at 1.58.34 AM.jpeg
+
+Screenshot 6
+WhatsApp Image 2026-12-20 at 1.58.50 AM.jpeg
+
+Screenshot 7
+WhatsApp Image 2026-12-20 at 1.59.01 AM.jpeg
+
+Screenshot 8
+WhatsApp Image 2026-12-20 at 1.59.14 AM.jpeg
+
+Screenshot 9
+WhatsApp Image 2026-12-20 at 1.59.28 AM.jpeg
+
+Screenshot 10
+WhatsApp Image 2026-12-20 at 2.01.53 AM.jpeg
+
+Screenshot 11
+WhatsApp Image 2026-12-20 at 2.02.11 AM.jpeg
+
+Screenshot 12
+WhatsApp Image 2026-12-20 at 2.02.23 AM.jpeg
+
+Screenshot 13
+WhatsApp Image 2026-12-20 at 2.03.29 AM (1).jpeg
+
+Screenshot 14
+WhatsApp Image 2026-12-20 at 2.03.29 AM (2).jpeg
+
+Screenshot 15
+WhatsApp Image 2026-12-20 at 2.03.29 AM (3).jpeg
+
+Screenshot 16
+WhatsApp Image 2026-12-20 at 2.03.29 AM (4).jpeg
+
+Screenshot 17
+WhatsApp Image 2026-12-20 at 2.03.29 AM.jpeg
 
 ## Testing
 
